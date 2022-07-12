@@ -14,3 +14,5 @@ Possessed Column
 * This strange looking pillar seems to have undergone an enchantment, as it will drag itself slowly along and animate the skull atop it to endlessly harrass any who come by. A nuisance at worst. Not all of them seem to be animated, however.
 
 More to come!
+
+Note: As this is still a work in progress, some monsters may be changed later.
